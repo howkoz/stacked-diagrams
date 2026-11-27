@@ -3,9 +3,9 @@
 <title>Stacked Diagrams</title>
 <style>
 :root{--bg:#f7f7f8;--card:#ffffff;--ink:#18181b;--mute:#52525b;--line:#e4e4e7;--accent:#4338ca;--chip:#f4f4f5;--thumb:#ffffff;
---gattack:#b91c1c;--gdd:#4338ca;--gcode:#0f766e;--gportal:#b45309}
+--gattack:#b91c1c;--gdd:#4338ca;--gcode:#0f766e;--gportal:#b45309;--gcomp:#7e22ce}
 :root.dark{--bg:#0b0b0f;--card:#17171c;--ink:#f4f4f5;--mute:#a1a1aa;--line:#2a2a33;--chip:#23232b;--accent:#a5b4fc;--thumb:#e9e9ee;
---gattack:#f87171;--gdd:#818cf8;--gcode:#2dd4bf;--gportal:#fbbf24}
+--gattack:#f87171;--gdd:#818cf8;--gcode:#2dd4bf;--gportal:#fbbf24;--gcomp:#d8b4fe}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "Segoe UI",Arial,sans-serif}
 header{padding:28px 24px 8px;max-width:1240px;margin:0 auto;position:relative}
 h1{margin:0 0 4px;font-size:28px}.sub{color:var(--mute);margin:0 0 16px}
@@ -24,7 +24,7 @@ main{max-width:1240px;margin:0 auto;padding:8px 24px 40px;display:grid;grid-temp
 .tags{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
 .tag{font-size:12px;font-weight:600;border-radius:999px;padding:2px 10px;color:#fff}
 :root.dark .tag.g{color:#111}
-.tag.attack{background:var(--gattack)}.tag.dd{background:var(--gdd)}.tag.code{background:var(--gcode)}.tag.portal{background:var(--gportal)}
+.tag.attack{background:var(--gattack)}.tag.dd{background:var(--gdd)}.tag.code{background:var(--gcode)}.tag.portal{background:var(--gportal)}.tag.comp{background:var(--gcomp)}
 .tag.t{background:var(--chip);color:var(--mute)}.date{color:var(--mute);font-size:13px;margin-left:auto}
 h2{font-size:18px;margin:4px 0 0}.about{margin:0;color:var(--ink)}
 .actions{display:flex;gap:8px;margin-top:auto;padding-top:8px}
@@ -46,13 +46,24 @@ dialog iframe{width:100%;height:calc(92vh - 44px);border:0;display:block;backgro
 <header>
   <button id="theme" type="button" aria-label="Switch between light and dark">Dark</button>
   <h1>Stacked Diagrams</h1>
-  <p class="sub">19 live stack diagrams since 8 Nov 2026. Click a picture to expand it here; every diagram plays step by step and has its own light and dark switch. <span id="count"></span></p>
+  <p class="sub">20 live stack diagrams since 8 Nov 2026. Click a picture to expand it here; every diagram plays step by step and has its own light and dark switch. <span id="count"></span></p>
   <div class="bar" role="toolbar">
-    <button class="chip on" data-f="all">All</button><button class="chip" data-f="attack">Card attack and reCAPTCHA</button><button class="chip" data-f="dd">Orchestrator design docs</button><button class="chip" data-f="code">Orchestrator code flows</button><button class="chip" data-f="portal">Payments portal</button>
+    <button class="chip on" data-f="all">All</button><button class="chip" data-f="attack">Card attack and reCAPTCHA</button><button class="chip" data-f="dd">Orchestrator design docs</button><button class="chip" data-f="code">Orchestrator code flows</button><button class="chip" data-f="portal">Payments portal</button><button class="chip" data-f="comp">Comp plans</button>
     <input type="search" placeholder="Search a title or ticket, for example PAYMT-498 or DD-005" aria-label="Search">
   </div>
 </header>
 <main>
+<article class="card" data-g="comp" data-search="comp plans as stack diagrams: six plans, two views each unilevel, binary, matrix, stairstep breakaway, hybrid and unicity&#x27;s own plan: one order paid up the line, then a grown team, with the rate beside every payout. learning series comp plans">
+  <button class="thumb" data-open="comp-plans/00-Comp-Plan-Stack-Diagrams-Index.html" data-title="Comp plans as stack diagrams: six plans, two views each" aria-label="Expand Comp plans as stack diagrams: six plans, two views each">
+    <img class="lt" src="_thumbs/00-Comp-Plan-Stack-Diagrams-Index.jpg" alt="" loading="lazy"><img class="dk" src="_thumbs/00-Comp-Plan-Stack-Diagrams-Index-dark.jpg" alt="" loading="lazy"><span class="open">Click to expand</span>
+  </button>
+  <div class="body">
+    <div class="tags"><span class="tag g comp">Comp plans</span><span class="tag t">Learning series</span><span class="date">2026-11-27</span></div>
+    <h2>Comp plans as stack diagrams: six plans, two views each</h2>
+    <p class="about">Unilevel, binary, matrix, stairstep breakaway, hybrid and Unicity&#x27;s own plan: one order paid up the line, then a grown team, with the rate beside every payout.</p>
+    <div class="actions"><button class="btn" data-open="comp-plans/00-Comp-Plan-Stack-Diagrams-Index.html" data-title="Comp plans as stack diagrams: six plans, two views each">Expand</button><a class="btn ghost" href="comp-plans/00-Comp-Plan-Stack-Diagrams-Index.html" target="_blank" rel="noopener">Open full page</a></div>
+  </div>
+</article>
 <article class="card" data-g="portal" data-search="payments portal admin site, every page every page of the payments portal and what it controls, with path buttons (updated 26 nov). paymt-523 payments portal">
   <button class="thumb" data-open="Payments-Portal-Admin-Site.html" data-title="Payments portal admin site, every page" aria-label="Expand Payments portal admin site, every page">
     <img class="lt" src="_thumbs/Payments-Portal-Admin-Site.jpg" alt="" loading="lazy"><img class="dk" src="_thumbs/Payments-Portal-Admin-Site-dark.jpg" alt="" loading="lazy"><span class="open">Click to expand</span>
